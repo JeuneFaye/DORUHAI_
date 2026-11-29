@@ -22,7 +22,7 @@ public class MoveCharacterInput : MonoBehaviour
                 if (newAgent != null)
                 {
                     agent = newAgent;
-                    characterName.text = newAgent.GetComponent<Character>().Name;
+                    characterName.text = newAgent.GetComponent<CharacterNeedsSystem>().Name;
                 }
             }
         }

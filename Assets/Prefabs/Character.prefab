@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8052444267366163054}
   - component: {fileID: 8241813061832136802}
-  - component: {fileID: 6969617144602111350}
   - component: {fileID: 4036760067738616398}
   m_Layer: 0
   m_Name: Character
@@ -58,18 +57,6 @@ CapsuleCollider:
   m_Height: 2.99
   m_Direction: 1
   m_Center: {x: 0, y: 0.14, z: 0}
---- !u!114 &6969617144602111350
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1721669561028051925}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 017bd1e18a49e1f46a67284cebc99b21, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Character
 --- !u!195 &4036760067738616398
 NavMeshAgent:
   m_ObjectHideFlags: 0
