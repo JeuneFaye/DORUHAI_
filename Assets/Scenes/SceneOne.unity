@@ -11986,6 +11986,8 @@ MonoBehaviour:
   - state: 100
     needType: 3
   hungerSlider: {fileID: 1339144232}
+  energySlider: {fileID: 1502558138}
+  hygieneSlider: {fileID: 1602698285}
   funSlider: {fileID: 571153642}
 --- !u!1 &1259405676
 GameObject:
@@ -14824,6 +14826,8 @@ MonoBehaviour:
   - state: 0
     needType: 3
   hungerSlider: {fileID: 0}
+  energySlider: {fileID: 0}
+  hygieneSlider: {fileID: 0}
   funSlider: {fileID: 0}
 --- !u!1001 &7332116982563171160
 PrefabInstance:
