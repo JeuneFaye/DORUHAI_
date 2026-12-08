@@ -26,11 +26,11 @@ public enum Needs
 public class CharacterNeedsSystem : MonoBehaviour
 {
     //TIMERS
-    [HideInInspector]
-    public float hungerDepletionTime = 0f;
-    private float energyDepletionTime = 0f;
-    private float hygieneDepletionTime = 0f;
-    private float funDepletionTime = 0f;
+    
+    [HideInInspector] public float hungerDepletionTime = 0f;
+    [HideInInspector] public float energyDepletionTime = 0f;
+    [HideInInspector] public float hygieneDepletionTime = 0f;
+    [HideInInspector] public float funDepletionTime = 0f;
 
     //Trial
 
@@ -40,9 +40,9 @@ public class CharacterNeedsSystem : MonoBehaviour
     [SerializeField] public string Name;
     public List<NeedsContainer> needs;
     [SerializeField] public NeedsUIElement hungerSlider;
-    [SerializeField] NeedsUIElement energySlider;
-    [SerializeField] NeedsUIElement hygieneSlider;
-    [SerializeField] NeedsUIElement funSlider;
+    [SerializeField] public NeedsUIElement energySlider;
+    [SerializeField] public NeedsUIElement hygieneSlider;
+    [SerializeField] public NeedsUIElement funSlider;
 
     public const int CharacterNeedsCount = 4;
 
@@ -95,11 +95,11 @@ public class CharacterNeedsSystem : MonoBehaviour
                 {
                     hungerDepletionTime = 0f; //RESETS TIMER FOR HUNGER
                 }
-                if (selectCharacter != null) //
+
+                /*if (selectCharacter != null)
                 {
                     selectCharacter.Food();
-                }
-                //Food(container);
+                }*/
                 break;
 
             case Needs.Energy:
@@ -109,7 +109,7 @@ public class CharacterNeedsSystem : MonoBehaviour
                     energyDepletionTime += Time.deltaTime;
                     if (energyDepletionTime >= 30f)
                     {
-                        float energyDamage = container.state -= 3f;
+                        float energyDamage = container.state -= 5f;
                         energyDepletionTime = 0f;
                         energySlider.SetStatus(container.state);
                     }
@@ -118,7 +118,6 @@ public class CharacterNeedsSystem : MonoBehaviour
                 {
                     energyDepletionTime = 0f; //RESETS TIMER FOR HUNGER
                 }
-                EnergyRefill(container);
                 break;
 
             case Needs.Hygiene:
@@ -137,7 +136,6 @@ public class CharacterNeedsSystem : MonoBehaviour
                 {
                     hygieneDepletionTime = 0f; //RESETS TIMER FOR HUNGER
                 }
-                Soap(container);
                 break;
 
 
@@ -158,95 +156,11 @@ public class CharacterNeedsSystem : MonoBehaviour
                 {
                     funDepletionTime = 0f; //RESTARTS TIMER FOR FUN
                 }
-                Fun(container);
                 break;
 
 
         }
     }
-
-    //FOOD TO REFILL HUNGER BAR
-    /*public void Food(NeedsContainer container)
-    {
-        if (Input.GetKeyDown(KeyCode.F) && container.state >= 100) 
-        {
-            container.state = Mathf.Clamp(container.state, 0f, 100f);
-            Debug.Log("Your Character is full!");
-            //break; //
-            return;
-        }
-
-        if (Input.GetKeyDown(KeyCode.F)) // To add food everytime to press F until character is full
-        {
-            int food = 5;
-            container.state = Mathf.Clamp(container.state + food, 0f, 100f);
-            //Debug.Log($"Got food! + {food}");
-            hungerDepletionTime = 0f;
-            hungerSlider.SetStatus(container.state);
-            //break; 
-            return;
-        }
-
-    }*/
-
-    public void EnergyRefill(NeedsContainer container)
-    {
-        if (Input.GetKeyDown(KeyCode.R) && container.state >= 100)
-        {
-            container.state = Mathf.Clamp(container.state, 0f, 100f);
-            Debug.Log("Your Character is fully energized!");
-            return;
-        }
-
-        if (Input.GetKeyDown(KeyCode.R)) // To add energy
-        {
-            int energy = 5;
-            container.state = Mathf.Clamp(container.state + energy, 0f, 100f);
-            energyDepletionTime = 0f;
-            energySlider.SetStatus(container.state);
-            return;
-        }
-    }
-
-    public void Soap(NeedsContainer container)
-    {
-        if (Input.GetKeyDown(KeyCode.T) && container.state >= 100)
-        {
-            container.state = Mathf.Clamp(container.state, 0f, 100f);
-            Debug.Log("Your Character is Clean!");
-            return;
-        }
-
-        if (Input.GetKeyDown(KeyCode.T)) // To add energy
-        {
-            int soap = 3;
-            container.state = Mathf.Clamp(container.state + soap, 0f, 100f);
-            hygieneDepletionTime = 0f;
-            hygieneSlider.SetStatus(container.state);
-            return;
-        }
-    }
-
-    //FUN TO REFILL FUN BAR
-    public void Fun(NeedsContainer container)
-    {
-        if (Input.GetKeyDown(KeyCode.G) && container.state >= 100)
-        {
-            container.state = Mathf.Clamp(container.state, 0f, 100f);
-            Debug.Log("Your Character is already happy!");
-            return;
-        }
-
-        if (Input.GetKeyDown(KeyCode.G)) // To add fun
-        {
-            int fun = 10;
-            container.state = Mathf.Clamp(container.state + fun, 0f, 100f);
-            //Debug.Log($"Got fun! + {fun}");
-            funDepletionTime = 0f;
-            funSlider.SetStatus(container.state);
-            return;
-        }
-    } // REMEMBER TO ADD FOR HYGIENE AND ENERGY
 
 }
 
