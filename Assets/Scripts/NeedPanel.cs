@@ -5,19 +5,27 @@ using System.Collections.Generic;
 public class NeedPanel : MonoBehaviour
 {
     [SerializeField] List<NeedsUIElement> children;
-    [SerializeField] CharacterNeedsSystem character;
+    CharacterNeedsSystem character;
 
-    // Update is called once per frame
     void Update()
     {
+        if (character == null)
+        {
+            return;
+        }
         UpdatePanel(character);
     }
 
-    public void UpdatePanel(CharacterNeedsSystem character)
+    public void SelectCharacter(CharacterNeedsSystem character)
+    {
+        this.character = character;
+    }
+
+    public void UpdatePanel(CharacterNeedsSystem charactershown)
     {
         for (int i = 0; i < children.Count; i++)
         {
-            children[i].SetStatus(character.needs[i].state);
+            children[i].SetStatus(charactershown.needs[i].state);
         }
     }
 }

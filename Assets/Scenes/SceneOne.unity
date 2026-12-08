@@ -10126,6 +10126,7 @@ GameObject:
   - component: {fileID: 330585547}
   - component: {fileID: 330585548}
   - component: {fileID: 330585549}
+  - component: {fileID: 330585550}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -10263,9 +10264,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bbe6bf68c89e0cb4b98a885d421143c3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveCharacterInput
-  agent: {fileID: 1198669399}
   mainCamera: {fileID: 330585545}
-  characterName: {fileID: 303430655}
+  selectCharacter: {fileID: 330585550}
 --- !u!114 &330585549
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10281,6 +10281,22 @@ MonoBehaviour:
   zoomMin: 10
   zoomMax: 35
   zoomSpeed: 35
+--- !u!114 &330585550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330585543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c92e30999dac94e40ae4c3129e3534a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectCharacter
+  selectCharacter: {fileID: 0}
+  mainCamera: {fileID: 330585545}
+  characterName: {fileID: 303430655}
+  needPanel: {fileID: 1148663712}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -11818,7 +11834,6 @@ MonoBehaviour:
   - {fileID: 1502558138}
   - {fileID: 1602698285}
   - {fileID: 571153642}
-  character: {fileID: 1198669406}
 --- !u!1001 &1148895619
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11939,11 +11954,6 @@ PrefabInstance:
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7570546501778027536, guid: 00dd3bf59c2a5a147ac2902be5c27eb9, type: 3}
   m_PrefabInstance: {fileID: 1148895619}
-  m_PrefabAsset: {fileID: 0}
---- !u!195 &1198669399 stripped
-NavMeshAgent:
-  m_CorrespondingSourceObject: {fileID: 4036760067738616398, guid: 5b2e55dc9d862f04fbddfbd814f4cac0, type: 3}
-  m_PrefabInstance: {fileID: 7332116982563171160}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1198669402 stripped
 Transform:
@@ -14817,18 +14827,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterNeedsSystem
   Name: Sukuna
   needs:
-  - state: 0
+  - state: 20
     needType: 0
-  - state: 0
+  - state: 40
     needType: 1
-  - state: 0
+  - state: 55
     needType: 2
-  - state: 0
+  - state: 60
     needType: 3
-  hungerSlider: {fileID: 0}
-  energySlider: {fileID: 0}
-  hygieneSlider: {fileID: 0}
-  funSlider: {fileID: 0}
+  hungerSlider: {fileID: 1339144232}
+  energySlider: {fileID: 1502558138}
+  hygieneSlider: {fileID: 1602698285}
+  funSlider: {fileID: 571153642}
 --- !u!1001 &7332116982563171160
 PrefabInstance:
   m_ObjectHideFlags: 0

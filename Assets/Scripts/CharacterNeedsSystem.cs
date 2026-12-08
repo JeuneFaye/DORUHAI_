@@ -3,7 +3,7 @@ using UnityEngine.Rendering;
 using System.Collections.Generic;
 using System;
 
-[Serializable]
+[System.Serializable]
 public class NeedsContainer
 {
     [Range(0, 100)] 
@@ -26,18 +26,20 @@ public enum Needs
 public class CharacterNeedsSystem : MonoBehaviour
 {
     //TIMERS
-    private float hungerDepletionTime = 0f;
+    [HideInInspector]
+    public float hungerDepletionTime = 0f;
     private float energyDepletionTime = 0f;
     private float hygieneDepletionTime = 0f;
     private float funDepletionTime = 0f;
 
-    //public float needsDamageDepletion = 10f;
+    //Trial
 
+    private SelectCharacter selectCharacter;
 
     //SLIDERS AND LIST
     [SerializeField] public string Name;
     public List<NeedsContainer> needs;
-    [SerializeField] NeedsUIElement hungerSlider;
+    [SerializeField] public NeedsUIElement hungerSlider;
     [SerializeField] NeedsUIElement energySlider;
     [SerializeField] NeedsUIElement hygieneSlider;
     [SerializeField] NeedsUIElement funSlider;
@@ -56,6 +58,7 @@ public class CharacterNeedsSystem : MonoBehaviour
 
     private void Start()
     {
+        
         hungerSlider = GameObject.Find("Hunger").GetComponent<NeedsUIElement>(); //CALLS THE SLIDER SCRIPT IN ORDER TO UPDATE IT
         energySlider = GameObject.Find("Energy").GetComponent<NeedsUIElement>();
         hygieneSlider = GameObject.Find("Hygiene").GetComponent<NeedsUIElement>();
@@ -92,8 +95,11 @@ public class CharacterNeedsSystem : MonoBehaviour
                 {
                     hungerDepletionTime = 0f; //RESETS TIMER FOR HUNGER
                 }
-
-                Food(container);
+                if (selectCharacter != null) //
+                {
+                    selectCharacter.Food();
+                }
+                //Food(container);
                 break;
 
             case Needs.Energy:
@@ -160,12 +166,13 @@ public class CharacterNeedsSystem : MonoBehaviour
     }
 
     //FOOD TO REFILL HUNGER BAR
-    public void Food(NeedsContainer container)
+    /*public void Food(NeedsContainer container)
     {
-        if (Input.GetKeyDown(KeyCode.F) && container.state >= 100)
+        if (Input.GetKeyDown(KeyCode.F) && container.state >= 100) 
         {
             container.state = Mathf.Clamp(container.state, 0f, 100f);
             Debug.Log("Your Character is full!");
+            //break; //
             return;
         }
 
@@ -176,9 +183,11 @@ public class CharacterNeedsSystem : MonoBehaviour
             //Debug.Log($"Got food! + {food}");
             hungerDepletionTime = 0f;
             hungerSlider.SetStatus(container.state);
+            //break; 
             return;
         }
-    }
+
+    }*/
 
     public void EnergyRefill(NeedsContainer container)
     {
