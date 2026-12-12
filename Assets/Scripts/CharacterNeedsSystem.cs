@@ -107,7 +107,7 @@ public class CharacterNeedsSystem : MonoBehaviour
                 {
                     //DEPLETES HUNGER REACHES ___ SECS AND REDUCES ITS NUM BY CERTAIN AMOUNT
                     energyDepletionTime += Time.deltaTime;
-                    if (energyDepletionTime >= 30f)
+                    if (energyDepletionTime >= 50f)
                     {
                         float energyDamage = container.state -= 5f;
                         energyDepletionTime = 0f;
@@ -145,7 +145,7 @@ public class CharacterNeedsSystem : MonoBehaviour
                 {
                     //DEPLETES FUN WHEN TIMER REACHES 20 SECS AND REDUCES ITS NUM BY CERTAIN AMOUNT
                     funDepletionTime += Time.deltaTime;
-                    if (funDepletionTime >= 40f)
+                    if (funDepletionTime >= 60f)
                     {
                         float funDamage = container.state -= 10f;
                         funDepletionTime = 0f;

@@ -179,6 +179,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -71472588596175690, guid: ffaac41417fb6e141855fe7a54d50066, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 48e7fc8b1f24e214f963b2be73281a24, type: 2}
     - target: {fileID: 919132149155446097, guid: ffaac41417fb6e141855fe7a54d50066, type: 3}
       propertyPath: m_Name
       value: tableRound
@@ -377,6 +381,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7601088235716932171, guid: a832e9238dd6a3740b9811b3e3329e7c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 271e66a346cc1974bb9cc61dc427b249, type: 2}
     - target: {fileID: 919132149155446097, guid: a832e9238dd6a3740b9811b3e3329e7c, type: 3}
       propertyPath: m_Name
       value: televisionModern
@@ -522,6 +530,81 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 1933746529620850778, guid: ccae28abfdff6c54d99c3eae5a0967d4, type: 3}
   m_PrefabInstance: {fileID: 128285210}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &163236475
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 163236476}
+  - component: {fileID: 163236478}
+  - component: {fileID: 163236477}
+  m_Layer: 5
+  m_Name: DragImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &163236476
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 163236475}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.6851426, y: 0.6851426, z: 0.6851426}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1395583433}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 3.3328857, y: 14.501007}
+  m_SizeDelta: {x: 90, y: 90}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &163236477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 163236475}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &163236478
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 163236475}
+  m_CullTransparentMesh: 1
 --- !u!43 &233719101
 Mesh:
   m_ObjectHideFlags: 0
@@ -716,7 +799,7 @@ PrefabInstance:
     - target: {fileID: 282075702551593858, guid: afe8ab617e8d4fc4d8d39dcd7ca0ecba, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 14bea107ea7cd2c41be1e55cc968bebb, type: 2}
+      objectReference: {fileID: 2100000, guid: 5d20257b914ecaa41a11c70f76c54506, type: 2}
     - target: {fileID: 282075702551593858, guid: afe8ab617e8d4fc4d8d39dcd7ca0ecba, type: 3}
       propertyPath: m_SelectedEditorRenderState
       value: 2
@@ -727,7 +810,7 @@ PrefabInstance:
       objectReference: {fileID: 475745351}
     - target: {fileID: 4466484408191818005, guid: afe8ab617e8d4fc4d8d39dcd7ca0ecba, type: 3}
       propertyPath: m_VersionIndex
-      value: 3499
+      value: 3538
       objectReference: {fileID: 0}
     - target: {fileID: 4466484408191818005, guid: afe8ab617e8d4fc4d8d39dcd7ca0ecba, type: 3}
       propertyPath: m_Faces.Array.size
@@ -10879,10 +10962,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4153014384403274924, guid: ea0b2276702e4694798fd6739a0d6e82, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d6e7922cc67d46a4394214d981a4002f, type: 2}
     - target: {fileID: 919132149155446097, guid: ea0b2276702e4694798fd6739a0d6e82, type: 3}
       propertyPath: m_Name
       value: bedSingle
       objectReference: {fileID: 0}
+    - target: {fileID: 6799178439504586683, guid: ea0b2276702e4694798fd6739a0d6e82, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 48e7fc8b1f24e214f963b2be73281a24, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10952,6 +11043,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: loungeSofa
       objectReference: {fileID: 0}
+    - target: {fileID: 2388366607733405082, guid: a915355dd37342e409b7c7e62019de70, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b13a38037fa96454fabe0ac723eab819, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11408,7 +11503,7 @@ RectTransform:
   m_GameObject: {fileID: 703271610}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.77609, y: 0.77609, z: 0.77609}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1440606371}
@@ -11416,7 +11511,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.000015258789, y: 49}
+  m_AnchoredPosition: {x: 8.357101, y: 12.495148}
   m_SizeDelta: {x: 0.000030518, y: -98}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &703271612
@@ -11483,7 +11578,7 @@ RectTransform:
   m_GameObject: {fileID: 714043916}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.8836021, y: 0.8836021, z: 0.8836021}
+  m_LocalScale: {x: 0.6857548, y: 0.6857548, z: 0.6857548}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1531419833}
@@ -11493,10 +11588,10 @@ RectTransform:
   - {fileID: 771631119}
   m_Father: {fileID: 1395583433}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 244.99786, y: -149}
-  m_SizeDelta: {x: 536, y: 100}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 68.328, y: 71.28875}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &714043918
 MonoBehaviour:
@@ -12036,7 +12131,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+  - {fileID: 2100000, guid: 064596819475f2e42824cad08fbaa35b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12456,10 +12551,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -3849679913769900688, guid: e969b1c5eb27c3c4fadc8a37f8854fe9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 271e66a346cc1974bb9cc61dc427b249, type: 2}
     - target: {fileID: 919132149155446097, guid: e969b1c5eb27c3c4fadc8a37f8854fe9, type: 3}
       propertyPath: m_Name
       value: kitchenStove
       objectReference: {fileID: 0}
+    - target: {fileID: 9077926073120308842, guid: e969b1c5eb27c3c4fadc8a37f8854fe9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b13a38037fa96454fabe0ac723eab819, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12934,7 +13037,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+  - {fileID: 2100000, guid: 064596819475f2e42824cad08fbaa35b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -13329,6 +13432,7 @@ RectTransform:
   m_Children:
   - {fileID: 703271611}
   - {fileID: 714043917}
+  - {fileID: 163236476}
   m_Father: {fileID: 1688316219}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -13351,6 +13455,7 @@ MonoBehaviour:
   foodItem: {fileID: 11400000, guid: 085283a8b2d577345ac431bc7f6c5202, type: 2}
   hotBarObject: {fileID: 714043916}
   inventorySlotParent: {fileID: 1440606370}
+  dragIcon: {fileID: 163236477}
 --- !u!1 &1440606370
 GameObject:
   m_ObjectHideFlags: 0
@@ -14250,6 +14355,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4575546016920837834, guid: bd9dfdb1935f7f34da80fa077ac5b07a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 271e66a346cc1974bb9cc61dc427b249, type: 2}
+    - target: {fileID: -3057147933212194604, guid: bd9dfdb1935f7f34da80fa077ac5b07a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b13a38037fa96454fabe0ac723eab819, type: 2}
+    - target: {fileID: -267388480630076389, guid: bd9dfdb1935f7f34da80fa077ac5b07a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b13a38037fa96454fabe0ac723eab819, type: 2}
     - target: {fileID: 919132149155446097, guid: bd9dfdb1935f7f34da80fa077ac5b07a, type: 3}
       propertyPath: m_Name
       value: GameObject
@@ -14323,6 +14440,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: sideTable
       objectReference: {fileID: 0}
+    - target: {fileID: 5415209846783195264, guid: 79c92393f711dc94a9568928340dc4ab, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 48e7fc8b1f24e214f963b2be73281a24, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14554,7 +14675,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+  - {fileID: 2100000, guid: 6ae9ec85ad206774ba7cc9a472f61c53, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15880,10 +16001,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -3849679913769900688, guid: e969b1c5eb27c3c4fadc8a37f8854fe9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 271e66a346cc1974bb9cc61dc427b249, type: 2}
     - target: {fileID: 919132149155446097, guid: e969b1c5eb27c3c4fadc8a37f8854fe9, type: 3}
       propertyPath: m_Name
       value: kitchenStove (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 9077926073120308842, guid: e969b1c5eb27c3c4fadc8a37f8854fe9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b13a38037fa96454fabe0ac723eab819, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15954,6 +16083,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7965937736948616712, guid: 8c81afd9e0796914bbfef0040e58b027, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 48e7fc8b1f24e214f963b2be73281a24, type: 2}
     - target: {fileID: 919132149155446097, guid: 8c81afd9e0796914bbfef0040e58b027, type: 3}
       propertyPath: m_Name
       value: bookcaseOpen
